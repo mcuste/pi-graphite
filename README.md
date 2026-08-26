@@ -3,6 +3,8 @@
 [![CI](https://github.com/mcuste/pi-graphite/actions/workflows/ci.yml/badge.svg)](https://github.com/mcuste/pi-graphite/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/@mcuste/pi-graphite)](https://www.npmjs.com/package/@mcuste/pi-graphite)
 
+![Graphite extension demo](docs/demo/pi-graphite-demo.gif)
+
 An extension for the [Pi](https://github.com/earendil-works/pi) and
 [Oh My Pi](https://github.com/can1357/oh-my-pi) terminal coding agents. It gives the model one
 `graphite` tool that runs a fixed set of [Graphite](https://graphite.com/docs/graphite-cli) stack

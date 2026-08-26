@@ -82,11 +82,15 @@
   "pi": {
     "extensions": [
       "./src/index.ts"
-    ]
+    ],
+    "video": "https://cdn.jsdelivr.net/gh/mcuste/pi-graphite@main/docs/demo/pi-graphite-demo.mp4",
+    "image": "https://cdn.jsdelivr.net/gh/mcuste/pi-graphite@main/docs/demo/pi-graphite-preview.png"
   },
   "omp": {
     "extensions": [
       "./src/index.ts"
-    ]
+    ],
+    "video": "https://cdn.jsdelivr.net/gh/mcuste/pi-graphite@main/docs/demo/pi-graphite-demo.mp4",
+    "image": "https://cdn.jsdelivr.net/gh/mcuste/pi-graphite@main/docs/demo/pi-graphite-preview.png"
   }
 }

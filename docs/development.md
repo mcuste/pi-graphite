@@ -68,6 +68,21 @@ pi install /absolute/path/to/pi-graphite
 omp plugin link /absolute/path/to/pi-graphite
 ```
 
+## Demo
+
+```bash
+vhs docs/demo/pi-graphite-demo.tape
+ffmpeg -y -ss 150 -i docs/demo/pi-graphite-demo.mp4 -frames:v 1 docs/demo/pi-graphite-preview.png
+```
+
+The tape starts `docs/demo/start-pi-graphite-demo.sh`, which builds a throwaway Graphite repository
+in `docs/demo/.sandbox` and runs Oh My Pi there with `--auto-approve`. One run writes the README gif
+and the gallery MP4, and the second command takes the still frame from it.
+
+The gallery reads `video` and `image` from the `pi` and `omp` objects in `package.json`. Only MP4
+works, and video wins over image. The URLs use jsDelivr, because `raw.githubusercontent.com` sends
+`text/plain` for MP4. They track `main`, so they resolve only after a push.
+
 ## Continuous integration
 
 `.github/workflows/ci.yml` runs the full `pnpm check` gate on every push and pull request, with

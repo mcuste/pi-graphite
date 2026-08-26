@@ -4,3 +4,4 @@ dist/
 test/.capability-*/
 test/.integration-*/
 *.tgz
+docs/demo/.sandbox/
